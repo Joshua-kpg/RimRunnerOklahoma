@@ -4806,6 +4806,21 @@
    "state": "unlisted",
    "winner": "home"
   },
+  "30f1c972-28e6-4cee-a674-b8bc84f78485": {
+   "awayMp": "722bc55c-5b8e-4054-aa0b-48e4c86c166c",
+   "awayScore": 77,
+   "date": "2026-12-22",
+   "forfeit": false,
+   "gameId": "ok26-x822",
+   "gameType": "non-conference",
+   "homeMp": "1686172d-ec18-486d-82c4-c823d655d044",
+   "homeScore": 37,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
+  },
   "3124e233-a47f-49d0-b548-bfcdc9501810": {
    "awayMp": "32beea95-e48d-4dd7-af43-39fa936c8fc3",
    "awayScore": 54,
